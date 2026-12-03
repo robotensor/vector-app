@@ -7,7 +7,7 @@ miner wallet.
 
 ## Install
 
-1. Download `vector-1.0.0.apk` from the [latest release](https://github.com/robotensor/vector-app/releases/latest).
+1. Download `vector-1.0.1.apk` from the [latest release](https://github.com/robotensor/vector-app/releases/latest).
 2. Open it on the phone. Android asks to allow installs from your browser or file manager: allow it once.
 3. Open **Vector** and follow **Set up this phone**.
 
@@ -20,8 +20,8 @@ miner wallet.
 ## Check the download
 
 ```bash
-sha256sum vector-1.0.0.apk
-# 706c48e50b769963bdfb3413313f192f3a706be763d58ecfdb0430bf8ae8c236
+sha256sum vector-1.0.1.apk
+# e7e86f936a895218915f82b2593428fe77bebf29cb90b86657f033079372fd4b
 ```
 
-Package id `ai.robotensor.vector`, version 1.0.0.
+Package id `ai.robotensor.vector`, version 1.0.1.
